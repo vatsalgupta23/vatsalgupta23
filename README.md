@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/hero?username=vatsalgupta23&theme=github-dark&style=aura" alt="Vatsal Gupta's GitHub profile card" width="100%" />
+<img src="https://www.gitskins.com/api/section/hero?username=vatsalgupta23&theme=neon&style=aura" alt="Vatsal Gupta's GitHub profile card" width="100%" />
 
 # Hi, I'm Vatsal 👋
 
@@ -21,6 +21,10 @@
 
 ### Featured projects
 
+<div align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=vatsalgupta23&theme=neon&style=aura" alt="Pinned projects: Museum App, portfolio and StartupTrading" width="100%" />
+</div>
+
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**Advisor Desk**](https://github.com/vatsalgupta23/advisor-desk) | Portfolio tool for financial advisors: founder equity and runway views, rebalancing trades, CSV imports, and a "needs attention" list | NestJS · GraphQL · Next.js 16 · PostgreSQL |
@@ -39,8 +43,8 @@
 ### GitHub activity
 
 <div align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=vatsalgupta23&theme=github-dark&style=aura" alt="GitHub stats" width="49%" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=vatsalgupta23&theme=github-dark&style=aura" alt="Contribution activity" width="49%" />
+  <img src="https://www.gitskins.com/api/section/stats?username=vatsalgupta23&theme=neon&style=aura" alt="GitHub stats" width="49%" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=vatsalgupta23&theme=neon&style=aura" alt="Contribution activity" width="49%" />
 </div>
 
 <p align="center"><sub>Profile cards by <a href="https://gitskins.com">GitSkins</a></sub></p>
